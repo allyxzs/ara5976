@@ -1,0 +1,33 @@
+{
+ "n": 5976,
+ "name": "Fences, Roads & Improvements Organizer",
+ "function": "Property improvements maintenance schedule",
+ "palette": "#ffd166",
+ "layout": "dial",
+ "port": 59760,
+ "defaults": [
+  46.0,
+  11.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  34.5,
+  5.75,
+  23.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (fence and road tasks)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 30 v64 M60 22 v72 M98 30 v64 M14 48 h92 M14 74 h92\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
